@@ -24,11 +24,11 @@ This page is the single source of truth for the day: the problems, the data, the
 
 ## The challenge
 
-> I don't want to tell you what to build: that is part of the fun. Explore the data, then go further and find more. Brainstorm as a team, or ask us questions on the day. What I want is your creative solution to the two problems we put in front of you.
->
-> **Stamati Liapis**, Cofounder and CTO, Enlaye
+We're not going to tell you what to build. Where's the fun in that?
 
-Pick one of the two problems below. Your team decides what to build.
+Dive into the data, explore the possibilities, and don't stop at what's provided. Go hunting for more data, challenge assumptions, brainstorm with your team, and ask us questions on the day.
+
+We've given you two problems. How you solve them is entirely up to you. Get creative, experiment, and surprise us!
 
 ## The two problems
 
@@ -53,24 +53,24 @@ Pick one of the two problems below. Your team decides what to build.
 1. **Start with our data.** Each data folder has a README with the columns, units and known quirks. Read it before you build, so your agent runs on the real thing.
 2. **Then go further.** Our data is a starting point, not a boundary. Bring in other public data, look at the problem from another angle, find things we did not think of.
 3. **Brainstorm, then ask us.** Talk it through as a team first. Enlaye mentors are on the floor all day; ask about the data, the owners or how public projects really work.
-4. **Build for the owner.** The people in each track have to use your work and defend their decisions in public. The judges ask whether a city or state team would use it next month, with a human signing off.
+4. **Build for the owner.** The people in each track have to use your work and defend their decisions in public. The judges ask whether a city or state team could use it next month, with a human signing off.
 
 ## Teams
 
 - 1 to 5 people per team. Solo is fine.
 - Each team picks one track: Schools or Bridges.
-- No team yet? After kickoff, use the find-a-team wall.
+- No team yet? You can find people all around you.
 
 ## How to submit
 
 1. **Sign up your team (Saturday morning).** Form your team, pick a track, then submit your team name and other information on the [Grok Bot Hackathon: Team Sign-Up](#quick-links) Google Form.
-2. **11:00 AM check-in.** Update your team information through the one [submission link](#quick-links). There is no README to submit: this only makes sure every team has submitted.
-3. **3:00 PM final update.** Update your submission from the same link until 3:00 PM; the new version replaces the earlier one. At 3:00 hacking stops and the judges score the last version.
+2. **11:00 AM check-in.** Update your team information through the one [submission link](#quick-links). This only ensures every team is checked in. 
+3. **3:00 PM final update.** Update your submission from the same link until 3:00 PM. At 3:00, hacking stops and the judges score the last version.
 4. **Prepare a 3 minute demo.** Finalists also get 90 seconds of judge questions.
 
 ## How judging works
 
-**Round 1: science fair (3:15 to 4:00 PM).** Judges work in pairs, 2 per track. Each pair scores the teams assigned to it and picks its top 3. A finalist round counts only with 3 Schools and 3 Bridges teams.
+**Round 1: Project Presentations (3:15 to 4:00 PM).** Judges work in pairs, 2 per track. Each pair scores the teams assigned to it and picks its top 3. A finalist round counts only with 3 Schools and 3 Bridges teams.
 
 **Round 2: finals (4:00 to 4:45 PM).** All 6 finalists present: 3 minute pitch, then 90 seconds of questions. The judges choose the winners, 1st to 3rd.
 
