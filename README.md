@@ -70,9 +70,9 @@ We've given you two problems. How you solve them is entirely up to you. Get crea
 
 ## How judging works
 
-**Round 1: Project Presentations (3:15 to 4:00 PM).** Judges work in pairs, 2 per track. Each pair scores the teams assigned to it and picks its top 3. A finalist round counts only with 3 Schools and 3 Bridges teams.
+**Round 1: Judges make a Round (3:15 to 4:00 PM).** Judges work in pairs, 2 per track. Each pair scores the teams assigned to it and picks its top 3. The finalist round includes only 3 Schools and 3 Bridges teams.
 
-**Round 2: finals (4:00 to 4:45 PM).** All 6 finalists present: 3 minute pitch, then 90 seconds of questions. The judges choose the winners, 1st to 3rd.
+**Round 2: Finalists' Presentations (4:00 to 4:45 PM).** All 6 finalists present: 3 minute pitch, then 90 seconds of questions. The judges choose the winners, 1st to 3rd.
 
 | Criterion | Weight | What judges look for |
 | --- | --- | --- |
@@ -85,10 +85,10 @@ A polished slide deck is not on the list. A working agent on real data, built ar
 
 ### Judges
 
+- **Stamati Liapis**, Cofounder and CTO, Enlaye; French Tech Boston Board
 - **Gabriela Torres**, Director of AI Innovation Ecosystem Development, MA AI Hub; Sundai Club
 - **Nathan Spielberg**, Cofounder and CTO, Tamarin AI; Build617
 - **Michael Evans**, Director, Office of Emerging Technology, City of Boston
-- **Stamati Liapis**, Cofounder and CTO, Enlaye; French Tech Boston Board
 
 ## Prizes
 
@@ -108,8 +108,8 @@ A polished slide deck is not on the list. A working agent on real data, built ar
 | 12:00 | Lunch (pizza) |
 | 2:30 | Last call: 30 minutes left |
 | 3:00 | Hacking stops. Last update on the submission link |
-| 3:15 to 4:00 | Round 1: science fair |
-| 4:00 to 4:45 | Round 2: finals |
+| 3:15 to 4:00 | Round 1: Judges make a round |
+| 4:00 to 4:45 | Round 2: Finalists' Presentations |
 | 4:45 to 5:30 | Winners, prizes and closing |
 
 ## Wi-Fi
@@ -126,9 +126,9 @@ There is no password to share.
 
 - **Stay in the event space.** Tape and no-go signs mark the areas that are off limits.
 - **One door.** Everyone comes in and leaves through the same door. Arrows point to the exits and bathrooms.
-- **No alcohol** at the event, at all.
+- **No alcohol/smoking** at the event or at Harvard Premises, at all.
 - **Keep it clean.** Trash and recycling go in the bags. We leave the office spotless.
 
 ## Contacts
 
-Questions: **Thibault** and **Cecilia**. On the day, you can also ask anyone from Enlaye in a vest.
+Questions? On the day, ask anyone from Enlaye in a blue Enlaye vest.
