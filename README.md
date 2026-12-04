@@ -58,8 +58,6 @@ File names say where each file comes from:
 - `DERIVED_*`: built by the organizers from public sources (joined, parsed from PDFs, summarized). Check the original when it matters.
 - `SIMULATED_*`: synthetic stand-ins for records owners keep internally. Simulated findings are **not** real conditions of real schools or bridges.
 
-Every CSV in a folder is also in one SQLite file ([`schools.sqlite`](data/schools/schools.sqlite), [`bridges.sqlite`](data/bridges/bridges.sqlite)). The repo is about 300 MB, so clone it early or over good Wi-Fi.
-
 ## How to approach the day
 
 1. **Start with our data.** Each data folder has a README ([Schools](data/schools/README.md), [Bridges](data/bridges/README.md)) with the files, join keys and known quirks, and a data dictionary ([Schools](data/schools/DATA_DICTIONARY.md), [Bridges](data/bridges/DATA_DICTIONARY.md)) with every column. Read them before you build, so your agent runs on the real thing.
