@@ -2,9 +2,9 @@
 
 > **Disclaimer:** Hackathon exercise using public and simulated data.
 
-**Saturday, December 5, 2026 · 114 Western Ave, Allston (Boston, MA 02134)**
+**Saturday, December 5, 2026 · Enlaye office, 114 Western Ave, Allston, MA 02134 · All times Eastern Time (ET)**
 
-Sponsored by Grok Bot. Cohosted by [Enlaye](https://www.enlaye.com) and French Tech Boston.
+Sponsored by Grok Bot. Cohosted by [Enlaye](https://www.enlaye.com) and La French Tech Boston.
 
 Two real problems from Massachusetts public owners, the data to start from, and one day to build an AI agent that helps. We give you the problems, not the solutions.
 
@@ -18,8 +18,7 @@ This page is the single source of truth for the day: the problems, the data, the
 
 | What | Link |
 | --- | --- |
-| Grok Bot Hackathon: Team Sign-Up (Saturday morning) | `TODO: Google Form link` |
-| Submission link (11:00 check-in and final update until 3:00 PM) | `TODO: submission link` |
+| Team sign-up, 11:00 check-in and final update until 3:00 PM (one form for all three) | [Grok Bot Hackathon: Team Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLScKj9tcvpjh6IO4y-aDWIZ7K-WlUhXHmYDZQe_4QriC2ghPOQ/viewform?usp=sharing) |
 | Schools data | [README](data/schools/README.md) · [data dictionary](data/schools/DATA_DICTIONARY.md) · [sources](data/schools/SOURCES.csv) · [folder](data/schools/) |
 | Bridges data | [README](data/bridges/README.md) · [data dictionary](data/bridges/DATA_DICTIONARY.md) · [sources](data/bridges/SOURCES.csv) · [folder](data/bridges/) |
 | Wi-Fi | [How to get online](#wi-fi) |
@@ -65,6 +64,12 @@ File names say where each file comes from:
 3. **Brainstorm, then ask us.** Talk it through as a team first. Enlaye mentors are on the floor all day; ask about the data, the owners or how public projects really work.
 4. **Build for the owner.** The people in each track have to use your work and defend their decisions in public. The judges ask whether a city or state team could use it next month, with a human signing off.
 
+## Who can take part
+
+- Only people on the confirmed attendee list can enter. **No walk-ins.** Registration on Luma was subject to host approval.
+- All participants are **18 or older**, as confirmed at registration.
+- You must sign the **Media Release & Waiver** (QR link in your guest email and on the door sign). **No release, no badge.**
+
 ## Teams
 
 - 1 to 5 people per team. Solo is fine.
@@ -73,9 +78,11 @@ File names say where each file comes from:
 
 ## How to submit
 
-1. **Sign up your team (Saturday morning).** Form your team, pick a track, then submit your team name and other information on the [Grok Bot Hackathon: Team Sign-Up](#quick-links) Google Form.
-2. **11:00 AM check-in.** Update your team information through the one [submission link](#quick-links). This only ensures every team is checked in. 
-3. **3:00 PM final update.** Update your submission from the same link until 3:00 PM. At 3:00, hacking stops and the judges score the last version.
+One form does everything: the [Grok Bot Hackathon: Team Sign-Up](https://docs.google.com/forms/d/e/1FAIpQLScKj9tcvpjh6IO4y-aDWIZ7K-WlUhXHmYDZQe_4QriC2ghPOQ/viewform?usp=sharing) Google Form.
+
+1. **Sign up your team (Saturday morning).** Form your team, pick a track, then submit your team name and other information on the form.
+2. **11:00 AM check-in.** Update your team information on the same form. This only ensures every team is checked in.
+3. **3:00 PM final update.** Update your submission on the same form until 3:00 PM. At 3:00, hacking stops and the judges score the last version.
 4. **Prepare a 3 minute demo.** Finalists also get 90 seconds of judge questions.
 
 ## How judging works
@@ -108,16 +115,16 @@ A polished slide deck is not on the list. A working agent on real data, built ar
 
 ## Schedule
 
-| Time | What happens |
+| Time (ET) | What happens |
 | --- | --- |
 | 8:00 to 8:30 | Doors open: check-in, name tags, find-a-team wall. The door closes at 8:30 |
-| 8:30 | Kickoff, then teams form and sign up |
+| 8:30 | Kickoff, then teams form and sign up on the form |
 | About 9:00 | Guest Q&A with the room |
 | 9:30 | Hacking starts |
-| 11:00 | Check-in on the submission link |
+| 11:00 | Check-in on the form |
 | 12:00 | Lunch (pizza) |
 | 2:30 | Last call: 30 minutes left |
-| 3:00 | Hacking stops. Last update on the submission link |
+| 3:00 | Hacking stops. Last update on the form |
 | 3:15 to 4:00 | Round 1: Judges make a round |
 | 4:00 to 4:45 | Round 2: Finalists' Presentations |
 | 4:45 to 5:30 | Winners, prizes and closing |
