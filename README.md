@@ -1,5 +1,7 @@
 # Grok Bot Hackathon: Massachusetts Infrastructure
 
+> **Disclaimer:** Hackathon exercise using public and simulated data.
+
 **Saturday, December 5, 2026 · 114 Western Ave, Allston (Boston, MA 02134)**
 
 Sponsored by Grok Bot. Cohosted by [Enlaye](https://www.enlaye.com) and French Tech Boston.
@@ -18,8 +20,8 @@ This page is the single source of truth for the day: the problems, the data, the
 | --- | --- |
 | Grok Bot Hackathon: Team Sign-Up (Saturday morning) | `TODO: Google Form link` |
 | Submission link (11:00 check-in and final update until 3:00 PM) | `TODO: submission link` |
-| Schools data | [`data/schools/`](data/schools/) |
-| Bridges data | [`data/bridges/`](data/bridges/) |
+| Schools data | [README](data/schools/README.md) · [data dictionary](data/schools/DATA_DICTIONARY.md) · [sources](data/schools/SOURCES.csv) · [folder](data/schools/) |
+| Bridges data | [README](data/bridges/README.md) · [data dictionary](data/bridges/DATA_DICTIONARY.md) · [sources](data/bridges/SOURCES.csv) · [folder](data/bridges/) |
 | Wi-Fi | [How to get online](#wi-fi) |
 
 ## The challenge
@@ -38,7 +40,7 @@ We've given you two problems. How you solve them is entirely up to you. Get crea
 
 **Problem:** K-12 school buildings are aging and capital is limited. Every renovation choice must be justified to the school committee, town meeting or city council, and to families.
 
-**Data:** [`data/schools/`](data/schools/). `TODO: one line on what the dataset is and where it comes from.`
+**Data:** [`data/schools/`](data/schools/README.md). 141 Boston Public Schools buildings: real BuildBPS condition ratings, DESE enrollment, energy use (BERDO and city utility bills), Boston capital plans and the MSBA pipeline, plus simulated condition assessments, work orders, enrollment projections and meeting minutes. Start with the [README](data/schools/README.md).
 
 ### 2. Bridges
 
@@ -46,11 +48,21 @@ We've given you two problems. How you solve them is entirely up to you. Get crea
 
 **Problem:** hundreds of bridges need repair, and inspection reports pile up faster than engineers can act on them.
 
-**Data:** [`data/bridges/`](data/bridges/). `TODO: one line on what the dataset is and where it comes from.`
+**Data:** [`data/bridges/`](data/bridges/README.md). 200 real Massachusetts bridges from the 2025 National Bridge Inventory (Greater Boston and Western Massachusetts) with rating history since 1992, element conditions, real MassDOT bid prices, NOAA storms and real town inspection reports, plus simulated inspection reports (some scanned), work orders and crew calendars. Start with the [README](data/bridges/README.md).
+
+### About the data
+
+File names say where each file comes from:
+
+- `PUBLIC_*`: real published data, kept as published. `SOURCES.csv` in each folder gives the URL and download date.
+- `DERIVED_*`: built by the organizers from public sources (joined, parsed from PDFs, summarized). Check the original when it matters.
+- `SIMULATED_*`: synthetic stand-ins for records owners keep internally. Simulated findings are **not** real conditions of real schools or bridges.
+
+Every CSV in a folder is also in one SQLite file ([`schools.sqlite`](data/schools/schools.sqlite), [`bridges.sqlite`](data/bridges/bridges.sqlite)). The repo is about 300 MB, so clone it early or over good Wi-Fi.
 
 ## How to approach the day
 
-1. **Start with our data.** Each data folder has a README with the columns, units and known quirks. Read it before you build, so your agent runs on the real thing.
+1. **Start with our data.** Each data folder has a README ([Schools](data/schools/README.md), [Bridges](data/bridges/README.md)) with the files, join keys and known quirks, and a data dictionary ([Schools](data/schools/DATA_DICTIONARY.md), [Bridges](data/bridges/DATA_DICTIONARY.md)) with every column. Read them before you build, so your agent runs on the real thing.
 2. **Then go further.** Our data is a starting point, not a boundary. Bring in other public data, look at the problem from another angle, find things we did not think of.
 3. **Brainstorm, then ask us.** Talk it through as a team first. Enlaye mentors are on the floor all day; ask about the data, the owners or how public projects really work.
 4. **Build for the owner.** The people in each track have to use your work and defend their decisions in public. The judges ask whether a city or state team could use it next month, with a human signing off.
