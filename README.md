@@ -22,6 +22,8 @@ This page is the single source of truth for the day: the problems, the data, the
 | Schools data | [README](data/schools/README.md) · [data dictionary](data/schools/DATA_DICTIONARY.md) · [sources](data/schools/SOURCES.csv) · [folder](data/schools/) |
 | Bridges data | [README](data/bridges/README.md) · [data dictionary](data/bridges/DATA_DICTIONARY.md) · [sources](data/bridges/SOURCES.csv) · [folder](data/bridges/) |
 | Wi-Fi | [How to get online](#wi-fi) |
+| New to Grok | [Signup](https://grok.com/plans/referral?sku=sku_iFHd43ge7daR&interval=MONTHLY&code=GTKJ-TBS0-GGDW-Y3C3#subscribe) |
+| Already using Grok | [Signup](https://cursor.com/redeem/event/boston-meetup-du8633) |
 
 ## The challenge
 
